@@ -1,0 +1,8 @@
+{
+  "interface": "wlp2s0",
+  "ssid": "Authorized-Lab",
+  "security": "WPA3",
+  "channel": "36",
+  "frequency": "5180",
+  "signal": "72"
+}

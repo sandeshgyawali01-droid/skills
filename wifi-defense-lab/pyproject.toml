@@ -1,0 +1,8 @@
+[project]
+name = "wifi-defense-lab"
+version = "0.1.0"
+description = "Authorized Wi-Fi security posture audit"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["wifi_defense_lab"]
